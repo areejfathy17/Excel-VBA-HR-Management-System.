@@ -31,6 +31,15 @@ It uses no PivotTables, so there is nothing to refresh. A hidden calculation she
         Tbl_Leaves[LeaveDate], "<"  & DATE(DashYear, 2, 1))
 ```
 
+## Screenshots
+
+| | |
+| --- | --- |
+| ![Main menu](screenshots/02-main-menu.png) Main menu | ![Employee status](screenshots/03-employee-status-form.png) Employee status form, loaded by partial-name search |
+| ![Violations](screenshots/04-violations-form.png) Violations form | ![Duplicate leave](screenshots/05-duplicate-leave-blocked.png) Duplicate leave blocked |
+| ![Edit confirmation](screenshots/06-edit-confirmation.png) Every edit and delete asks for confirmation | ![Employees database](screenshots/07-employees-database.png) Employee database (view only) |
+| ![Protected sheet](screenshots/08-protected-sheet.png) Direct typing into a data sheet is blocked | ![Audit log](screenshots/09-audit-log.png) Audit log of every change |
+
 ## Tools
 
 Excel (structured tables, named ranges, data validation, charts), VBA (UserForms, modules, workbook events, sheet protection).
@@ -39,7 +48,7 @@ Excel (structured tables, named ranges, data validation, charts), VBA (UserForms
 
 ```
 HR_System.xlsm               the workbook, sample data loaded
-src/modules/                 modCore (search, IDs, audit, protection), modDashboard, modNav, modSetup
+src/modules/                 Module1 (form launchers), modCore (search, IDs, audit, protection), modDashboard, modNav, modSetup
 src/forms/                   code-behind of the three forms
 src/workbook/ThisWorkbook.vba
 sample-data/HR_SampleData.xlsx   15 fictitious employees with status, violation and leave records
