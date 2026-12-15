@@ -6,6 +6,8 @@ An Excel-based HR system for a hospital security department. Employee status, vi
 
 ![Dashboard](screenshots/01-dashboard.png)
 
+**Demo video (95 s):** [demo/hr-system-demo.mp4](demo/hr-system-demo.mp4). It walks through search, add, edit and delete, the validation rules, the dashboard year filter, sheet protection and the audit log.
+
 ## The solution
 
 One `.xlsm` workbook with a main menu and three data-entry forms. Users never type into the tables directly.
@@ -53,6 +55,7 @@ src/forms/                   code-behind of the three forms
 src/workbook/ThisWorkbook.vba
 sample-data/HR_SampleData.xlsx   15 fictitious employees with status, violation and leave records
 screenshots/
+demo/hr-system-demo.mp4
 ```
 
 The `src/` files are text exports of the VBA project, so the code can be read on GitHub without opening Excel.
